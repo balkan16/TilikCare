@@ -8,15 +8,6 @@ Built on Databricks Free Edition for the CMU DSC x Databricks x Virtue Foundatio
 
 **Demo video (74 s):** [docs/demo/TilikCare_demo.mp4](docs/demo/TilikCare_demo.mp4)
 
-![Results for dialysis near Gaya: ranked cards and map](docs/screenshots/03_results_map.jpg)
-
-## Screenshots
-| | |
-|---|---|
-| ![Landing page](docs/screenshots/01_landing.jpg) **Landing page** | ![Choose a service](docs/screenshots/02_choose_service.jpg) **Step 1: what care** |
-| ![Facility page with evidence checklist](docs/screenshots/04_facility_evidence.jpg) **Facility page: road distance, call, evidence checklist** | ![Search inside the record](docs/screenshots/05_record_search.jpg) **Gaps, record search, all nearby options** |
-| ![Plain-language case](docs/screenshots/06_plain_language.jpg) **Plain words read as a service, labelled as AI** | ![SMS channel](docs/screenshots/07_sms_mockup.jpg) **SMS channel (phone mockup, real relay replies)** |
-
 ## Architecture
 ![How TilikCare works](docs/architecture.png)
 
@@ -46,7 +37,7 @@ Both channels use the same SQL function (`find_care_fast`) and the same evidence
 | `relay/` | SMS relay (`sms_relay_v4.py`, Python standard library only) |
 | `sql/` | SQL that builds the derived tables and functions |
 | `sql/live/` | Current definitions of the functions, exported from Unity Catalog (JSON) |
-| `docs/` | Demo video, screenshots and architecture diagram |
+| `docs/` | Demo video and architecture diagram |
 
 ## SQL files
 | File | Builds | Used live |
