@@ -6,7 +6,10 @@ Tell us where the patient is and what care they need. TilikCare finds the neares
 
 Built on Databricks Free Edition for the CMU DSC x Databricks x Virtue Foundation datathon (Fall 2026). Pilot focus: Gaya District, Bihar.
 
-**Demo video (74 s):** [docs/demo/TilikCare_demo.mp4](docs/demo/TilikCare_demo.mp4)
+
+https://github.com/user-attachments/assets/a0c32eb3-19fb-4683-99c0-ecca0a17e1ab
+
+
 
 ## Architecture
 ![How TilikCare works](docs/architecture.png)
