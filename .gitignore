@@ -3,3 +3,6 @@
 __pycache__/
 .databricks/
 .DS_Store
+
+# local notes, not part of the project
+Claude outputs/

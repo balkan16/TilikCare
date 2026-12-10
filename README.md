@@ -6,6 +6,20 @@ Tell us where the patient is and what care they need. TilikCare finds the neares
 
 Built on Databricks Free Edition for the CMU DSC x Databricks x Virtue Foundation datathon (Fall 2026). Pilot focus: Gaya District, Bihar.
 
+**Demo video (74 s):** [docs/demo/TilikCare_demo.mp4](docs/demo/TilikCare_demo.mp4)
+
+![Results for dialysis near Gaya: ranked cards and map](docs/screenshots/03_results_map.jpg)
+
+## Screenshots
+| | |
+|---|---|
+| ![Landing page](docs/screenshots/01_landing.jpg) **Landing page** | ![Choose a service](docs/screenshots/02_choose_service.jpg) **Step 1: what care** |
+| ![Facility page with evidence checklist](docs/screenshots/04_facility_evidence.jpg) **Facility page: road distance, call, evidence checklist** | ![Search inside the record](docs/screenshots/05_record_search.jpg) **Gaps, record search, all nearby options** |
+| ![Plain-language case](docs/screenshots/06_plain_language.jpg) **Plain words read as a service, labelled as AI** | ![SMS channel](docs/screenshots/07_sms_mockup.jpg) **SMS channel (phone mockup, real relay replies)** |
+
+## Architecture
+![How TilikCare works](docs/architecture.png)
+
 ## Channels
 - **Web app** (`app/`): landing page plus a map dashboard, deployed as a Databricks App. Search bar ("What care" + "Where"), result cards, map with distance pins coloured by evidence, and a facility page with road distance, an evidence checklist and directions.
 - **SMS** (`relay/`): a health worker texts `CARE <need> <PIN or city>` from any basic phone. A small Python relay passes it to the same Databricks functions and replies by SMS with the 2 nearest options.
@@ -32,6 +46,7 @@ Both channels use the same SQL function (`find_care_fast`) and the same evidence
 | `relay/` | SMS relay (`sms_relay_v4.py`, Python standard library only) |
 | `sql/` | SQL that builds the derived tables and functions |
 | `sql/live/` | Current definitions of the functions, exported from Unity Catalog (JSON) |
+| `docs/` | Demo video, screenshots and architecture diagram |
 
 ## SQL files
 | File | Builds | Used live |
