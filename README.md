@@ -2,7 +2,7 @@
 
 **Find. Verify. Better.**
 
-Tell us where the patient is and what care they need. TilikCare finds the nearest facilities in India that offer it, and shows the evidence from each facility's own record so you can judge it before you call.
+Tell us where the patient is and what care they need. TilikCare finds the nearest facilities in India that offer it, and shows the evidence from each facility's own record so you can judge it before you call. Our main focus is that helping health workers in rural areas send mothers and families to the right facility, faster and with proof.
 
 Built on Databricks Free Edition for the CMU DSC x Databricks x Virtue Foundation datathon (Fall 2026). Pilot focus: Gaya District, Bihar.
 
